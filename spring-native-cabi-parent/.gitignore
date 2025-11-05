@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+__pycache__/
+*.so
+*.dylib
+*.dll
+*.h
+.DS_Store
